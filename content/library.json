@@ -233,5 +233,27 @@
     ],
     "order": 21,
     "authorSlug": "osios-paisios-velitskofsky"
+  },
+  "synomilies-kassianou-a": {
+    "author": "Αββάς Κασσιανός ο Ρωμαίος",
+    "description": "Οι πρώτες δέκα συνομιλίες με τους Πατέρες της ερήμου.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Μοναχισμός",
+      "Ασκητική"
+    ],
+    "order": 22,
+    "authorSlug": "avvas-kassianos-o-romaios"
+  },
+  "synomilies-kassianou-b": {
+    "author": "Αββάς Κασσιανός ο Ρωμαίος",
+    "description": "Οι υπόλοιπες συνομιλίες με τους Πατέρες της ερήμου, οι μοναχικοί κανονισμοί και τα οκτώ βασικά πάθη.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Μοναχισμός",
+      "Ασκητική"
+    ],
+    "order": 23,
+    "authorSlug": "avvas-kassianos-o-romaios"
   }
 }
