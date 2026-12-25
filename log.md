@@ -60,3 +60,6 @@
 
 ## 21. 2026-12-25 20:30
 - Προστέθηκαν τα «Κρίνα του αγρού» του Οσίου Παϊσίου Βελιτσκόφσκυ από το `md/Όσιος Παΐσιος Βελιτσκόφκυ - Κρίνα του αγρού.md` στα `content/krina-tou-agrou-paisios/kef-0.md`–`kef-45.md`, με μεταδεδομένα στο `content/library.json` και εξώφυλλο από την [Ιερά Μονή Παρακλήτου](https://imparaklitou.gr/index.php/el/ekdoseis/rosika/keimena/krina-tou-agrou-detail) στο `public/images/krina-tou-agrou-paisios.png`.
+
+## 22. 2026-12-25 20:42
+- Προστέθηκε το εξώφυλλο που έστειλε ο χρήστης για το «Υἱέ, δός μοι, σὴν καρδίαν…» στο `public/images/yie-dos-moi-sin-kardian-ignatios.png`.
