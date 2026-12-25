@@ -255,5 +255,27 @@
     ],
     "order": 23,
     "authorSlug": "avvas-kassianos-o-romaios"
+  },
+  "katichiseis-kyrillou": {
+    "author": "Άγιος Κύριλλος Ιεροσολύμων",
+    "description": "Προκατήχηση, Κατηχήσεις Φωτιζομένων και Μυσταγωγικές Κατηχήσεις, με παράρτημα.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Κατήχηση",
+      "Δογματική"
+    ],
+    "order": 24,
+    "authorSlug": "agios-kyrillos-ierosolymon"
+  },
+  "osios-serafeim-tou-sarof": {
+    "author": "Όσιος Σεραφείμ του Σάρωφ",
+    "description": "Επιλογή δεκατεσσάρων διηγήσεων για τον Όσιο Σεραφείμ του Σάρωφ.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Βίοι Αγίων",
+      "Πνευματική ζωή"
+    ],
+    "order": 25,
+    "authorSlug": "osios-serafeim-tou-sarof"
   }
 }

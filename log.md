@@ -66,3 +66,6 @@
 
 ## 23. 2026-12-25 21:00
 - Προστέθηκαν δύο ξεχωριστά βιβλία `content/synomilies-kassianou-a/` και `content/synomilies-kassianou-b/` από το ενιαίο αρχείο του Αββά Κασσιανού στο `md/`. Ενημερώθηκε το `content/library.json` και προστέθηκαν τα εξώφυλλα των τόμων [Α΄](https://www.stamoulis.gr/p-406274.aspx) και [Β΄](https://www.stamoulis.gr/p-406278.aspx) από τον κατάλογο Σταμούλη. `npm run validate:content`: 23 βιβλία, 0 σφάλματα, 0 προειδοποιήσεις.
+
+## 24. 2026-12-25 21:15
+- Προστέθηκαν οι «Κατηχήσεις» του Αγίου Κυρίλλου Ιεροσολύμων και οι 14 διηγήσεις «Όσιος Σεραφείμ του Σάρωφ» από τα αντίστοιχα αρχεία `md/`. Ενημερώθηκε το `content/library.json` και προστέθηκαν εξώφυλλα από τον [κατάλογο Σταμούλη](https://www.stamoulis.gr/ViewShopProduct.aspx?FromSearch=1&ProductId=406267&SearchStr=) και την [Ιερά Μονή Παρακλήτου](https://imparaklitou.gr/index.php/el/ekdoseis/rosika/morfes/osios-serafeim-tou-sarof-detail).
