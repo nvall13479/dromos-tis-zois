@@ -57,3 +57,6 @@
 
 ## 20. 2026-12-25 20:20
 - Προστέθηκε το «Υἱέ, δός μοι, σὴν καρδίαν…» του Αγίου Ιγνατίου Μπριαντσιανίνωφ από το `md/Ιγνατίου Μπριαντσιανίνωφ - Υἱέ, δός μοι, σὴν καρδίαν….md` στα `content/yie-dos-moi-sin-kardian-ignatios/kef-0.md`–`kef-17.md`, με μεταδεδομένα στο `content/library.json`. Η [διαδικτυακή πηγή](https://greekdownloads.wordpress.com/2023/12/31/) εμφανίζει εικόνα του Αγίου και δεν εντοπίστηκε επιβεβαιωμένο εξώφυλλο της έκδοσης του 1978. Εκκρεμεί εξώφυλλο. `npm run validate:content`.
+
+## 21. 2026-12-25 20:30
+- Προστέθηκαν τα «Κρίνα του αγρού» του Οσίου Παϊσίου Βελιτσκόφσκυ από το `md/Όσιος Παΐσιος Βελιτσκόφκυ - Κρίνα του αγρού.md` στα `content/krina-tou-agrou-paisios/kef-0.md`–`kef-45.md`, με μεταδεδομένα στο `content/library.json` και εξώφυλλο από την [Ιερά Μονή Παρακλήτου](https://imparaklitou.gr/index.php/el/ekdoseis/rosika/keimena/krina-tou-agrou-detail) στο `public/images/krina-tou-agrou-paisios.png`.
