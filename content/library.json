@@ -211,5 +211,16 @@
     ],
     "order": 19,
     "authorSlug": "agios-nektarios-aiginis"
+  },
+  "yie-dos-moi-sin-kardian-ignatios": {
+    "author": "Άγιος Ιγνάτιος Μπριαντσιανίνωφ",
+    "description": "Ορθόδοξη αναφορά στην καρδιακή ή νοερά προσευχή του Ιησού, σε μετάφραση Επιφανίου Ασσιώτη.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Νοερά προσευχή",
+      "Ησυχασμός"
+    ],
+    "order": 20,
+    "authorSlug": "agios-ignatios-mpriantsianinof"
   }
 }
