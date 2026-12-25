@@ -199,5 +199,17 @@
     ],
     "order": 18,
     "authorSlug": "agios-nikodimos-agioritis"
+  },
+  "to-gnothi-safton-nektarios": {
+    "author": "Άγιος Νεκτάριος Αιγίνης",
+    "description": "Κείμενα αυτογνωσίας για την πίστη, την ελπίδα, την αγάπη και τις ηθικές αρετές. Απόδοση στη Νέα Ελληνική από την Ευανθία Χατζή.",
+    "tags": [
+      "Πατερικά κείμενα",
+      "Αυτογνωσία",
+      "Ηθική",
+      "Πνευματική ζωή"
+    ],
+    "order": 19,
+    "authorSlug": "agios-nektarios-aiginis"
   }
 }
