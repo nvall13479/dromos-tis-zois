@@ -69,3 +69,6 @@
 
 ## 24. 2026-12-25 21:15
 - Προστέθηκαν οι «Κατηχήσεις» του Αγίου Κυρίλλου Ιεροσολύμων και οι 14 διηγήσεις «Όσιος Σεραφείμ του Σάρωφ» από τα αντίστοιχα αρχεία `md/`. Ενημερώθηκε το `content/library.json` και προστέθηκαν εξώφυλλα από τον [κατάλογο Σταμούλη](https://www.stamoulis.gr/ViewShopProduct.aspx?FromSearch=1&ProductId=406267&SearchStr=) και την [Ιερά Μονή Παρακλήτου](https://imparaklitou.gr/index.php/el/ekdoseis/rosika/morfes/osios-serafeim-tou-sarof-detail).
+
+## 25. 2026-12-28 12:00
+- Προστέθηκε η «Ιστορία της ελληνικής φιλοσοφίας» του Κ. Δ. Γεωργούλη από το αντίστοιχο αρχείο `md/` σε 10 αρχεία `content/istoria-ellinikis-filosofias-georgoulis/kef-0.md`–`kef-9.md`, με εισαγωγή, έξι περιόδους και δύο πίνακες. Ενημερώθηκε το `content/library.json` και προστέθηκε το εξώφυλλο της έκδοσης 2015 από τις [εκδόσεις Παπαδήμα](https://www.papadimasbooks.gr/product.asp?catid=330&title=ekdoseis-dhm.-n.-papadima-filosofia-istoria-tis-ellinikis-filosofias-).

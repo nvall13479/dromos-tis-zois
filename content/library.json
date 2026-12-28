@@ -277,5 +277,16 @@
     ],
     "order": 25,
     "authorSlug": "osios-serafeim-tou-sarof"
+  },
+  "istoria-ellinikis-filosofias-georgoulis": {
+    "author": "Κωνσταντίνος Δ. Γεωργούλης",
+    "description": "Ιστορική έκθεση της ελληνικής φιλοσοφίας από την αρχαϊκή εποχή έως τον εικοστό αιώνα, με πηγές και πίνακες.",
+    "tags": [
+      "Ιστορία της φιλοσοφίας",
+      "Ελληνική φιλοσοφία",
+      "Θεολογία"
+    ],
+    "order": 26,
+    "authorSlug": "konstantinos-georgoulis"
   }
 }
